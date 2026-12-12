@@ -1,0 +1,35 @@
+{
+  "project": 3,
+  "slug": "03_packet_parser",
+  "title": "Ethernet / IPv4 / UDP parser",
+  "goal": "Extract the 26-byte lab payload from UDP port 5001.",
+  "probe_clock": "eth_rx_clk",
+  "probes": [
+    {
+      "index": 0,
+      "signal": "payload_valid",
+      "width": 1
+    },
+    {
+      "index": 1,
+      "signal": "{payload_index,payload_byte}",
+      "width": 13
+    },
+    {
+      "index": 2,
+      "signal": "byte_index",
+      "width": 8
+    },
+    {
+      "index": 3,
+      "signal": "ethertype",
+      "width": 16
+    },
+    {
+      "index": 4,
+      "signal": "udp_dst_port",
+      "width": 16
+    }
+  ],
+  "historical_exact_snapshot": false
+}
