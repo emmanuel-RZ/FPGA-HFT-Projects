@@ -33,9 +33,15 @@ Initial development and verification of Ethernet communication functionality on 
 
 ### 02 — MII Nibbles to Bytes
 
+**Status:** Completed
+
+Explored the conversion of 4-bit MII nibbles into 8-bit Ethernet bytes, byte-valid signaling, and on-board hardware debugging using the Integrated Logic Analyzer (ILA).
+
+### 03 — Ethernet / IPv4 / UDP Parser
+
 **Status:** In Progress
 
-Assemble two four-bit transfers into one byte.
+Exploring Ethernet, IPv4, and UDP packet structures, hardware-based packet filtering, and UDP payload extraction using SystemVerilog.
 
 Additional projects will be documented as development progresses.
 
