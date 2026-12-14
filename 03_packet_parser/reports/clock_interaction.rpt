@@ -1,0 +1,25 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Dec 14 16:47:42 2026
+| Host         : MannyLOQ16 running 64-bit major release  (build 9200)
+| Command      : report_clock_interaction -file reports/clock_interaction.rpt
+| Design       : top
+| Device       : 7a35ti-csg324
+| Speed File   : -1L  PRODUCTION 1.23 2018-06-13
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Interaction Report
+
+Clock Interaction Table
+-----------------------
+
+                                        WNS                            TNS Failing  TNS Total    WNS Path         Clock-Pair           Inter-Clock     
+From Clock          To Clock            Clock Edges  WNS(ns)  TNS(ns)    Endpoints    Endpoints  Requirement(ns)  Classification       Constraints     
+------------------  ------------------  -----------  -------  -------  -----------  -----------  ---------------  -------------------  --------------  
+eth_rx_clock        eth_rx_clock        rise - rise    35.22     0.00            0          696            40.00  Clean                Timed           
+sys_clk             eth_rx_clock        rise - rise     8.23     0.00            0           80            10.00  No Common Clock      Timed (unsafe)  
+sys_clk             sys_clk             rise - rise     6.52     0.00            0           62            10.00  Clean                Timed           
+
+

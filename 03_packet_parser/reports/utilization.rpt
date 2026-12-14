@@ -1,0 +1,42 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Dec 14 16:47:41 2026
+| Host         : MannyLOQ16 running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file reports/utilization.rpt
+| Design       : top
+| Device       : xc7a35ticsg324-1L
+| Speed File   : -1L
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------------------+---------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|            Instance           |                 Module                | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++-------------------------------+---------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| top                           |                                 (top) |        969 |        823 |       0 |  146 | 1603 |      2 |      0 |          0 |
+|   (top)                       |                                 (top) |          9 |          9 |       0 |    0 |   45 |      0 |      0 |          0 |
+|   u_ila                       |                                 ila_0 |        866 |        720 |       0 |  146 | 1478 |      2 |      0 |          0 |
+|     inst                      |                 ila_0_ila_v6_2_19_ila |        866 |        720 |       0 |  146 | 1478 |      2 |      0 |          0 |
+|       ila_core_inst           |            ila_0_ila_v6_2_19_ila_core |        865 |        719 |       0 |  146 | 1472 |      2 |      0 |          0 |
+|         (ila_core_inst)       |            ila_0_ila_v6_2_19_ila_core |         54 |          0 |       0 |   54 |   97 |      0 |      0 |          0 |
+|         u_ila_cap_ctrl        | ila_0_ila_v6_2_19_ila_cap_ctrl_legacy |         96 |         49 |       0 |   47 |  173 |      0 |      0 |          0 |
+|           u_cap_addrgen       |     ila_0_ila_v6_2_19_ila_cap_addrgen |         80 |         43 |       0 |   37 |  167 |      0 |      0 |          0 |
+|             (u_cap_addrgen)   |     ila_0_ila_v6_2_19_ila_cap_addrgen |         17 |         16 |       0 |    1 |  114 |      0 |      0 |          0 |
+|         u_ila_regs            |        ila_0_ila_v6_2_19_ila_register |        592 |        591 |       0 |    1 |  965 |      0 |      0 |          0 |
+|           (u_ila_regs)        |        ila_0_ila_v6_2_19_ila_register |        278 |        277 |       0 |    1 |  161 |      0 |      0 |          0 |
+|           U_XSDB_SLAVE        |              ila_0_xsdbs_v1_0_5_xsdbs |         76 |         76 |       0 |    0 |  213 |      0 |      0 |          0 |
+|         u_trig                |         ila_0_ila_v6_2_19_ila_trigger |         70 |         28 |       0 |   42 |  126 |      0 |      0 |          0 |
+|         xsdb_memory_read_inst |      ila_0_ltlib_v1_0_3_generic_memrd |         44 |         42 |       0 |    2 |   77 |      0 |      0 |          0 |
+|   u_packet_parser             |                         packet_parser |         90 |         90 |       0 |    0 |   66 |      0 |      0 |          0 |
++-------------------------------+---------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+
+
