@@ -39,9 +39,9 @@ Explored the conversion of 4-bit MII nibbles into 8-bit Ethernet bytes, byte-val
 
 ### 03 — Ethernet / IPv4 / UDP Parser
 
-**Status:** In Progress
+**Status:** Completed
 
-Exploring Ethernet, IPv4, and UDP packet structures, hardware-based packet filtering, and UDP payload extraction using SystemVerilog.
+Examined Ethernet, IPv4, and UDP packet structures, streaming packet filtering, and extraction of a 26-byte UDP payload on destination port 5001 using SystemVerilog. Used Python-generated test packets and the Integrated Logic Analyzer (ILA) to debug packet reception and payload-valid signaling on the FPGA.
 
 Additional projects will be documented as development progresses.
 
